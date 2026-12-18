@@ -42,7 +42,7 @@ const INTENTS = [
     a: () => {
       const p = pub("revar3r");
       return {
-        text: `ReVar3R — first author, under review (arXiv:2610.07883). ${p.tldr.split(". With")[0]}.`,
+        text: `ReVar3R — first author, accepted at ICLR 2027 (arXiv:2610.07883). ${p.tldr.split(". With")[0]}.`,
         action: { type: "lab", tab: "revar3r", label: "open the ReVar3R demo" },
       };
     },
@@ -120,7 +120,7 @@ const INTENTS = [
       text: `${publications.length} papers: ${publications.filter((p) => p.status === "under review").length} under review (${publications
         .filter((p) => p.status === "under review")
         .map(shortName)
-        .join(", ")}) and ${publications.filter((p) => p.status !== "under review").length} peer-reviewed, including a Q1 journal paper in IEEE Access.`,
+        .join(", ")}) and ${publications.filter((p) => p.status !== "under review").length} peer-reviewed, including ReVar3R at ICLR 2027 and a Q1 journal paper in IEEE Access.`,
       action: { type: "scroll", id: "publications", label: "show the papers" },
     }),
   },

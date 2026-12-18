@@ -41,14 +41,14 @@ const ME = "S. Mahdi";
 
 export const publications = [
   {
-    id: "U1",
+    id: "C1",
     slug: "revar3r",
-    status: "under review",
+    status: "accepted",
     title: "ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction",
     authors: [ME, "F. B. Salim", "R. B. Rabbani", "A. N. Zereen"],
     position: "first author",
-    venue: "Under review at a top-tier ML conference · arXiv:2610.07883",
-    year: 2026,
+    venue: "ICLR 2027 · International Conference on Learning Representations · arXiv:2610.07883",
+    year: 2027,
     links: [{ label: "arXiv", href: "https://arxiv.org/abs/2610.07883" }],
     tldr:
       "Showed in closed form that run-to-run similarity-frame (Sim(3)) variation contaminates training-free perturbation uncertainty from frozen feed-forward 3D models, and that aligning runs before taking variance removes it. With no retraining and no labels, this lowers sparsification error (AUSE) below the models' built-in confidence in 11 of 18 backbone–dataset conditions (15 of 18 with held-out fusion), across VGGT, MASt3R and π³ on six datasets.",
@@ -56,7 +56,7 @@ export const publications = [
       "Conceived the problem, derived the closed-form gauge-contamination result, designed the estimator, and ran all experiments across VGGT, MASt3R and π³.",
   },
   {
-    id: "U2",
+    id: "U1",
     slug: "camdet",
     status: "under review",
     title: "CAMDet: Camera-Agnostic Monocular Metric 3D Object Detection with Learned Intrinsic Feature Conditioning",
@@ -70,7 +70,7 @@ export const publications = [
     contribution: "Co-designed the detection pipeline with the first author and ran the experiments and ablations.",
   },
   {
-    id: "U3",
+    id: "U2",
     slug: "lmsa",
     status: "under review",
     title: "Layer-Matched Sparse Attention for Low-Redundancy 3D Reconstruction",
@@ -84,7 +84,7 @@ export const publications = [
     contribution: "First and corresponding author.",
   },
   {
-    id: "U4",
+    id: "U3",
     slug: "intervene3d",
     status: "under review",
     title: "Less Than Meets the Eye: Action-Set Identifiability and Principled Abstention for 3D Physical Geometry",
@@ -113,7 +113,7 @@ export const publications = [
     figure: "/projects/stroke.png",
   },
   {
-    id: "C1",
+    id: "C2",
     slug: "gesture-keyboard",
     status: "published",
     title: "Vision-based Hand Gesture Virtual Keyboard-Mouse Framework with Bilingual Next-word Prediction",
@@ -130,7 +130,7 @@ export const publications = [
     figure: "/projects/hand-gesture.png",
   },
   {
-    id: "C2",
+    id: "C3",
     slug: "sleep-4stage",
     status: "published",
     title: "Improved Photoplethysmography-Based Four-Stage Sleep Classification with Explainable AI-Driven Machine Learning",
@@ -145,7 +145,7 @@ export const publications = [
     tldr: "Four-stage sleep staging from PPG signals, with explainable AI exposing which physiological features drive each decision.",
   },
   {
-    id: "C3",
+    id: "C4",
     slug: "sleep-stage-ml",
     status: "published",
     title: "Machine Learning Approaches in Photoplethysmography-Based Sleep Stage Classification",
@@ -174,11 +174,11 @@ export const experience = [
     when: "2024 — present",
     note: "undergraduate researcher from 2024 · Undergraduate Research Assistant since Nov 2025",
     bullets: [
-      ["ReVar3R [U1]", "first author — conceived the problem, derived the closed-form gauge-contamination result, designed the estimator, and ran all experiments across VGGT, MASt3R and π³."],
-      ["CAMDet [U2]", "second author — co-designed the detection pipeline and ran the experiments and ablations."],
+      ["ReVar3R [C1]", "first author, ICLR 2027 — conceived the problem, derived the closed-form gauge-contamination result, designed the estimator, and ran all experiments across VGGT, MASt3R and π³."],
+      ["CAMDet [U1]", "second author — co-designed the detection pipeline and ran the experiments and ablations."],
       ["DRISTEE", "undergraduate thesis, first author, grade A+, RSGI-funded: a six-module assistive agent for blind and low-vision users driven by one RGB camera."],
       ["Cervical cancer screening", "contributed to and supervised an edge-deployable cytology classifier; guided implementation and evaluation."],
-      ["Co-authored", "journal and conference papers on explainable facial-landmark analysis and physiological-signal classification [J1, C2, C3]."],
+      ["Co-authored", "journal and conference papers on explainable facial-landmark analysis and physiological-signal classification [J1, C3, C4]."],
     ],
   },
   {

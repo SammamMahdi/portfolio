@@ -126,8 +126,9 @@ export function Publications() {
       <div className="container">
         <SectionHead id="publications" title="Papers" cmd="cat papers.bib --sort=status">
           <p>
-            Four manuscripts under review, including my first-author ReVar3R and LMSA (CVPR); four peer-reviewed papers —
-            one in a Q1 journal (IEEE Access) and three at IEEE conferences. Each one comes with a live figure.
+            My first-author ReVar3R is accepted at ICLR 2027, alongside four peer-reviewed IEEE papers — one in a Q1 journal
+            (IEEE Access) and three at conferences. Three more are under review, including my first-author LMSA (CVPR). Each one
+            comes with a live figure.
           </p>
         </SectionHead>
 

@@ -420,7 +420,7 @@ export default function LabViewport() {
           note="a small simulation written for this page (≈1.5k points, 6 runs). The numbers in the panel come from the toy, not the paper."
         >
           Training-free and label-free, gauge-aligned variance gets lower AUSE than the models’ built-in confidence in 11 of
-          18 backbone–dataset conditions (15 of 18 with held-out fusion) across VGGT, MASt3R and π³ on six datasets.
+          18 backbone–dataset conditions (15 of 18 with held-out fusion) across VGGT, MASt3R and π³ on six datasets. Accepted at ICLR 2027.
         </Footnote>
       )}
       {tab === "camdet" && (

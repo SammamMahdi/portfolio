@@ -16,7 +16,7 @@ const FILES = {
   ],
   "papers.bib": () =>
     publications.flatMap((p) => [
-      [`@${p.status === "published" && p.id.startsWith("J") ? "article" : p.status === "published" ? "inproceedings" : "unpublished"}{${p.slug}${p.year},`, "t-amber"],
+      [`@${p.status !== "under review" && p.id.startsWith("J") ? "article" : p.status !== "under review" ? "inproceedings" : "unpublished"}{${p.slug}${p.year},`, "t-amber"],
       `  title  = {${p.title}},`,
       `  author = {${p.authors.join(" and ")}},`,
       `  note   = {${p.venue}},`,

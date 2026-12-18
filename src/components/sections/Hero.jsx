@@ -9,8 +9,8 @@ const published = publications.length - inReview;
 const firstAuthor = publications.filter((p) => p.authors[0] === ME_NAME).length;
 
 const VITALS = [
-  { k: "papers", v: String(publications.length), sub: `${inReview} under review · ${published} published` },
-  { k: "first-author", v: String(firstAuthor), sub: "incl. ReVar3R · arXiv" },
+  { k: "papers", v: String(publications.length), sub: `${inReview} under review · ${published} peer-reviewed` },
+  { k: "first-author", v: String(firstAuthor), sub: "incl. ReVar3R · ICLR 2027" },
   { k: "cgpa", v: education.cgpa.toFixed(2), sub: `/ ${education.scale.toFixed(2)} · Highest Distinction` },
   { k: "urc 2025", v: "8th", sub: "globally · Mars rover AI/ML" },
 ];
